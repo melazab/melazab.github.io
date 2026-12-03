@@ -15,7 +15,7 @@ I began to study computers: dual-booted Linux, worked through parts of [SICP](ht
 
 ## Why Operating Systems?
 
-Operating systems sit at the intersection of hardware and application software, exactly where my work until now in embedded systems and biomedical instrumentation has been pointing me. Understanding the three OS fundamentals: virtualization, concurrency & persistence will make me a better systems programmer and give me the foundations that I need for the computing systems track at Georgia Tech.
+Operating systems sit at the intersection of hardware and application software, exactly where my work until now in embedded systems and biomedical instrumentation has been pointing me. Understanding the three OS fundamentals: virtualization, concurrency & persistence will make me a better systems programmer and give me the foundations that I need for deeper work in computing systems.
 
 ## About This Blog
 
