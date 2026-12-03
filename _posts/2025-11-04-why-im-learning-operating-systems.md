@@ -13,10 +13,6 @@ Three years ago when I was in grad school, I took an embedded systems course to 
 
 I began to study computers: dual-booted Linux, worked through parts of [SICP](https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs) and [TLPI](https://man7.org/tlpi/) and studied discrete math and algorithms. I built up solid fundamentals but never followed through on documenting my learning or completing nontrivial projects. Time to change that.
 
-## What Next?
-
-I was recently accepted into Georgia Tech's online master of science in computer science (OMSCS) program. I will continue working full-time while doing OMSCS part-time. Next Spring, I will take [GIOS](https://omscs.gatech.edu/cs-6200-introduction-operating-systems) and have already started going through the assigned textbook [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/), the canonical Operating Systems textbook suggested by [teachyourselfcs.com](https://teachyourselfcs.com/) to those who are self-studying computer science.
-
 ## Why Operating Systems?
 
 Operating systems sit at the intersection of hardware and application software, exactly where my work until now in embedded systems and biomedical instrumentation has been pointing me. Understanding the three OS fundamentals: virtualization, concurrency & persistence will make me a better systems programmer and give me the foundations that I need for the computing systems track at Georgia Tech.
