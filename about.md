@@ -19,7 +19,7 @@ permalink: /about/
 </p>
 
 <p>
-  You can find my full resume <a href="/resume/">here</a>.
+  You can find my CV <a href="/cv/">here</a>.
 </p>
 
 # About This Site

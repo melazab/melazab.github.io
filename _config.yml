@@ -30,7 +30,7 @@ github_username: melazab
 linkedin_username: mohamed-elazab
 header_pages:
   - about.md
-  - resume.md
+  - cv.md
 # Build settings
 theme: minima
 plugins:
